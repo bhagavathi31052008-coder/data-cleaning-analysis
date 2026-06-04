@@ -1,0 +1,22 @@
+
+Student Performance Analysis
+Objective
+To clean student academic data and analyze performance using visualization techniques.
+Data Cleaning
+Checked missing values
+Removed duplicate records
+Calculated average marks
+Visualizations
+Average Marks Bar Chart
+Performance Distribution Pie Chart
+Attendance Analysis Line Chart
+Findings
+Highest performing student identified.
+Attendance trends observed.
+Overall class performance analyzed.
+Tools Used
+Python
+Pandas
+Matplotlib
+Conclusion
+The project successfully demonstrates data cleaning, preprocessing, and visualization techniques used in Data Science.
